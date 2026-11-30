@@ -321,5 +321,12 @@ export const dailyScoreCatalog=[
     "revision": "4a240d39091d18c4f36b8cb5981ff1902aba7e8fde30dda052968468a7531bb5",
     "targetMoves": 8,
     "name": "Mixed workshop · 4 pieces"
+  },
+  {
+    "date": "2026-12-14",
+    "id": "daily-2026-12-14-v1",
+    "revision": "c284e87c5d934ff3f5c6f3a07b7cdd9b1e341f9d95118d8424fb9a7ccfb6ad39",
+    "targetMoves": 10,
+    "name": "Offset bridges · 5 pieces"
   }
 ];
