@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "rulesetVersion": "matter020-workshop-v1",
+  "id": "daily-2026-12-15-v1",
+  "name": "Offset bridges · 4 pieces",
+  "recipe": {
+    "id": "daily-2026-12-15-v1",
+    "name": "Offset bridges · 4 pieces",
+    "tip": "Plan the release order. Vacated mounting holes make room for the remaining screws.",
+    "pieces": [
+      {
+        "bar": [
+          [
+            80.5,
+            93
+          ],
+          [
+            261.5,
+            103
+          ]
+        ]
+      },
+      {
+        "bar": [
+          [
+            60.5,
+            226
+          ],
+          [
+            127.5,
+            238
+          ]
+        ]
+      },
+      {
+        "bar": [
+          [
+            221,
+            229
+          ],
+          [
+            271,
+            235
+          ]
+        ]
+      },
+      {
+        "bar": [
+          [
+            104,
+            358
+          ],
+          [
+            218,
+            370
+          ]
+        ]
+      }
+    ],
+    "spareCount": 2,
+    "hidden": [],
+    "solution": [
+      [
+        1,
+        [
+          105,
+          35
+        ]
+      ],
+      [
+        0,
+        [
+          245,
+          35
+        ]
+      ],
+      [
+        5,
+        [
+          80.5,
+          93
+        ]
+      ],
+      [
+        4,
+        [
+          261.5,
+          103
+        ]
+      ],
+      [
+        3,
+        [
+          221,
+          229
+        ]
+      ],
+      [
+        2,
+        [
+          271,
+          235
+        ]
+      ],
+      [
+        7,
+        [
+          60.5,
+          226
+        ]
+      ],
+      [
+        6,
+        [
+          127.5,
+          238
+        ]
+      ]
+    ]
+  },
+  "targetMoves": 8,
+  "witnessPolicy": "settle-after-each-move-2400"
+}
