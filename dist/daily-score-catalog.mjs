@@ -356,5 +356,12 @@ export const dailyScoreCatalog=[
     "revision": "a7a55ea26a441583838c792cb7c8c81d313603875dc9ed95c96775a31a8e0a9c",
     "targetMoves": 8,
     "name": "Offset bridges · 4 pieces"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "daily-2026-12-19-v1",
+    "revision": "8814801071fc3264977b78f9e359302de9aaed760e61e10ed5ae6a7037ee35d3",
+    "targetMoves": 14,
+    "name": "Corner foundry · 9 pieces"
   }
 ];
