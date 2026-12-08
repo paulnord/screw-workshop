@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "rulesetVersion": "matter020-workshop-v1",
+  "id": "daily-2026-12-22-v1",
+  "name": "Offset bridges · 5 pieces",
+  "recipe": {
+    "id": "daily-2026-12-22-v1",
+    "name": "Offset bridges · 5 pieces",
+    "tip": "Plan the release order. Vacated mounting holes make room for the remaining screws.",
+    "pieces": [
+      {
+        "bar": [
+          [
+            75.5,
+            109.5
+          ],
+          [
+            142.5,
+            94.5
+          ]
+        ]
+      },
+      {
+        "bar": [
+          [
+            230,
+            106.5
+          ],
+          [
+            290,
+            97.5
+          ]
+        ]
+      },
+      {
+        "bar": [
+          [
+            81,
+            241.5
+          ],
+          [
+            137,
+            232.5
+          ]
+        ]
+      },
+      {
+        "bar": [
+          [
+            231.5,
+            238.5
+          ],
+          [
+            286.5,
+            235.5
+          ]
+        ]
+      },
+      {
+        "bar": [
+          [
+            103.5,
+            362.5
+          ],
+          [
+            212.5,
+            373.5
+          ]
+        ]
+      }
+    ],
+    "spareCount": 2,
+    "hidden": [],
+    "solution": [
+      [
+        3,
+        [
+          105,
+          35
+        ]
+      ],
+      [
+        2,
+        [
+          245,
+          35
+        ]
+      ],
+      [
+        1,
+        [
+          290,
+          97.5
+        ]
+      ],
+      [
+        0,
+        [
+          142.5,
+          94.5
+        ]
+      ],
+      [
+        7,
+        [
+          230,
+          106.5
+        ]
+      ],
+      [
+        6,
+        [
+          75.5,
+          109.5
+        ]
+      ],
+      [
+        5,
+        [
+          286.5,
+          235.5
+        ]
+      ],
+      [
+        4,
+        [
+          137,
+          232.5
+        ]
+      ],
+      [
+        9,
+        [
+          231.5,
+          238.5
+        ]
+      ],
+      [
+        8,
+        [
+          81,
+          241.5
+        ]
+      ]
+    ]
+  },
+  "targetMoves": 10,
+  "witnessPolicy": "settle-after-each-move-2400"
+}

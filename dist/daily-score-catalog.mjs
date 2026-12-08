@@ -370,5 +370,19 @@ export const dailyScoreCatalog=[
     "revision": "af28bd829d1cb0240ce7cec23e452cf09f46ed2a22d7355dee59673816c43841",
     "targetMoves": 12,
     "name": "Split-bay assembly · 6 pieces"
+  },
+  {
+    "date": "2026-12-21",
+    "id": "daily-2026-12-21-v1",
+    "revision": "a02a4002f0df92f7a7278ffca0a79ffbd3fb234a6cf1824780a229386d40d2bf",
+    "targetMoves": 14,
+    "name": "Corner foundry · 9 pieces"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "daily-2026-12-22-v1",
+    "revision": "0cac0825b358f9668ba977cf14eea3d1b02542a8e483026fecd958e510f54de9",
+    "targetMoves": 10,
+    "name": "Offset bridges · 5 pieces"
   }
 ];
