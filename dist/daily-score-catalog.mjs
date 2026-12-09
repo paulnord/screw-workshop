@@ -384,5 +384,12 @@ export const dailyScoreCatalog=[
     "revision": "0cac0825b358f9668ba977cf14eea3d1b02542a8e483026fecd958e510f54de9",
     "targetMoves": 10,
     "name": "Offset bridges · 5 pieces"
+  },
+  {
+    "date": "2026-12-23",
+    "id": "daily-2026-12-23-v1",
+    "revision": "c2cc6a81299e36e1bb62386037d4335df04495f96cbb0160c4a70375bb8ccaea",
+    "targetMoves": 8,
+    "name": "Offset bridges · 4 pieces"
   }
 ];
