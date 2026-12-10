@@ -391,5 +391,12 @@ export const dailyScoreCatalog=[
     "revision": "c2cc6a81299e36e1bb62386037d4335df04495f96cbb0160c4a70375bb8ccaea",
     "targetMoves": 8,
     "name": "Offset bridges · 4 pieces"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "daily-2026-12-24-v1",
+    "revision": "5b365ff228148359d56cd22b3a5aba3d29b0e93db0f046a9559c05896dad0967",
+    "targetMoves": 8,
+    "name": "Weighted rails · 4 pieces"
   }
 ];
