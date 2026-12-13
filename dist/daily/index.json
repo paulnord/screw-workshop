@@ -355,6 +355,12 @@
       "id": "daily-2026-12-26-v1",
       "url": "2026-12-26.json",
       "sha256": "4a1196be11e46bfece9132584e4951c0af0119405bc73b2c312d17ae1bda83fe"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "daily-2026-12-27-v1",
+      "url": "2026-12-27.json",
+      "sha256": "eef518cd18e5620eae3eebcc9876649c56e9ec14f1798fd5b55a49080df48f31"
     }
   ]
 }

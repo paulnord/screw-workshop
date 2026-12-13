@@ -412,5 +412,12 @@ export const dailyScoreCatalog=[
     "revision": "4a1196be11e46bfece9132584e4951c0af0119405bc73b2c312d17ae1bda83fe",
     "targetMoves": 16,
     "name": "Corner foundry · 10 pieces"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "daily-2026-12-27-v1",
+    "revision": "eef518cd18e5620eae3eebcc9876649c56e9ec14f1798fd5b55a49080df48f31",
+    "targetMoves": 10,
+    "name": "Corner foundry · 7 pieces"
   }
 ];
