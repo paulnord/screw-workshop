@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "rulesetVersion": "matter020-workshop-v1",
+  "id": "daily-2026-12-31-v1",
+  "name": "Corner foundry · 5 pieces",
+  "recipe": {
+    "id": "daily-2026-12-31-v1",
+    "name": "Corner foundry · 5 pieces",
+    "tip": "Plan the release order. Vacated mounting holes make room for the remaining screws.",
+    "pieces": [
+      {
+        "bar": [
+          [
+            73,
+            128
+          ],
+          [
+            263,
+            130
+          ]
+        ]
+      },
+      {
+        "bar": [
+          [
+            109.5,
+            231.5
+          ],
+          [
+            260.5,
+            240.5
+          ]
+        ]
+      },
+      {
+        "bar": [
+          [
+            105.5,
+            345.5
+          ],
+          [
+            262.5,
+            338.5
+          ]
+        ]
+      },
+      {
+        "anchors": [
+          [
+            25,
+            85
+          ]
+        ],
+        "outline": [
+          [
+            8,
+            68
+          ],
+          [
+            42,
+            68
+          ],
+          [
+            38,
+            106
+          ],
+          [
+            10,
+            106
+          ]
+        ]
+      },
+      {
+        "anchors": [
+          [
+            325,
+            85
+          ]
+        ],
+        "outline": [
+          [
+            308,
+            68
+          ],
+          [
+            342,
+            68
+          ],
+          [
+            338,
+            106
+          ],
+          [
+            310,
+            106
+          ]
+        ]
+      }
+    ],
+    "spareCount": 2,
+    "hidden": [],
+    "solution": [
+      [
+        7,
+        [
+          105,
+          35
+        ]
+      ],
+      [
+        6,
+        [
+          245,
+          35
+        ]
+      ],
+      [
+        5,
+        [
+          25,
+          85
+        ]
+      ],
+      [
+        4,
+        [
+          325,
+          85
+        ]
+      ],
+      [
+        3,
+        [
+          262.5,
+          338.5
+        ]
+      ],
+      [
+        2,
+        [
+          260.5,
+          240.5
+        ]
+      ],
+      [
+        1,
+        [
+          109.5,
+          231.5
+        ]
+      ],
+      [
+        0,
+        [
+          263,
+          130
+        ]
+      ]
+    ]
+  },
+  "targetMoves": 8,
+  "witnessPolicy": "settle-after-each-move-2400"
+}
