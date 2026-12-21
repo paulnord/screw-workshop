@@ -468,5 +468,12 @@ export const dailyScoreCatalog=[
     "revision": "411272cee7392c10ba53b79112bb086cace268ac04a5dd390ad8942004f46f6e",
     "targetMoves": 14,
     "name": "Split-bay assembly · 7 pieces"
+  },
+  {
+    "date": "2027-01-04",
+    "id": "daily-2027-01-04-v1",
+    "revision": "fe3294c6eb66129a5ffd1115a3f59115eb49a14db8e2976773b2ff26fc660598",
+    "targetMoves": 10,
+    "name": "Weighted rails · 5 pieces"
   }
 ];
