@@ -475,5 +475,12 @@ export const dailyScoreCatalog=[
     "revision": "fe3294c6eb66129a5ffd1115a3f59115eb49a14db8e2976773b2ff26fc660598",
     "targetMoves": 10,
     "name": "Weighted rails · 5 pieces"
+  },
+  {
+    "date": "2027-01-05",
+    "id": "daily-2027-01-05-v1",
+    "revision": "888e67c63eadd03603d035dac7c137a03094342a0b2d52a7ef6f31f9ab745bb3",
+    "targetMoves": 10,
+    "name": "Corner foundry · 6 pieces"
   }
 ];
