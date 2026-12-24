@@ -421,6 +421,12 @@
       "id": "daily-2027-01-06-v1",
       "url": "2027-01-06.json",
       "sha256": "5b37e5a2cc6bb0a5fabf2a65778cc84236577c56c1999145241f6175e2a0a30d"
+    },
+    {
+      "date": "2027-01-07",
+      "id": "daily-2027-01-07-v1",
+      "url": "2027-01-07.json",
+      "sha256": "ebc81a6be624c3ca874ca9c1746ac532d0e3a62aa28a5563de1ecd815ab73d3d"
     }
   ]
 }
