@@ -496,5 +496,12 @@ export const dailyScoreCatalog=[
     "revision": "ebc81a6be624c3ca874ca9c1746ac532d0e3a62aa28a5563de1ecd815ab73d3d",
     "targetMoves": 12,
     "name": "Corner foundry · 8 pieces"
+  },
+  {
+    "date": "2027-01-08",
+    "id": "daily-2027-01-08-v1",
+    "revision": "1fa5d5f43e508f9145ea3235633b0327008923e1bd802acb177f2261bbd0559c",
+    "targetMoves": 12,
+    "name": "Split-bay assembly · 6 pieces"
   }
 ];
