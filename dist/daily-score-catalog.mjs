@@ -538,5 +538,12 @@ export const dailyScoreCatalog=[
     "revision": "5dcad85264633faee945956844e2b674cbe23e4cad33e3430aba5028ea1b885c",
     "targetMoves": 14,
     "name": "Corner foundry · 9 pieces"
+  },
+  {
+    "date": "2027-01-14",
+    "id": "daily-2027-01-14-v1",
+    "revision": "75693572fd8f6de22b5a035dd85073a6e2988dfd8f9614e45ef1143f5e9d9053",
+    "targetMoves": 12,
+    "name": "Mixed workshop · 6 pieces"
   }
 ];
